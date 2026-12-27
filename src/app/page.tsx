@@ -26,17 +26,17 @@ const STATS = [
 const PRODUCTS = [
   {
     name: "Immo",
-    tagline: "Transactions, diagnostics et permis de construire",
+    tagline: "Ventes immobilières et diagnostics énergétiques",
     description:
-      "Recherchez des transactions immobilières (DVF), des diagnostics de performance énergétique (DPE) et des permis de construire (Sit@del2) partout en France, avec une carte des prix au m² par zone.",
+      "Explorez les ventes immobilières (DVF) et les diagnostics de performance énergétique (DPE), avec une carte des prix au m² par zone.",
     href: "https://immo.openhexa.fr",
-    sources: ["DVF", "DPE", "Sit@del2"],
+    sources: ["DVF", "DPE"],
     accent: "immo",
     Icon: IconHouse,
   },
   {
     name: "Essence",
-    tagline: "Prix des carburants en temps réel",
+    tagline: "Prix des carburants à jour",
     description:
       "Comparez les prix à la pompe des stations-service françaises, triés par prix, distance ou fraîcheur des données, avec un score de pertinence calculé pour chaque station.",
     href: "https://essence.openhexa.fr",
@@ -66,7 +66,7 @@ const STEPS = [
     Icon: IconCode,
     title: "Open source de bout en bout",
     description:
-      "Le code de chaque produit — backend, frontend, librairie partagée — est public sur GitHub, sous licence libre, réutilisable et audité par tous.",
+      "Le code de chaque produit — backend, frontend, librairie partagée — est public sur GitHub, sous licence AGPL-3.0, réutilisable et vérifiable par tous.",
   },
 ];
 
@@ -79,7 +79,7 @@ const REPOS = [
   {
     name: "immo-back",
     tag: "API",
-    description: "FastAPI · transactions DVF, diagnostics DPE, permis de construire Sit@del2.",
+    description: "Go · ventes DVF, diagnostics DPE, prix par zone.",
   },
   {
     name: "immo-front",
@@ -89,7 +89,7 @@ const REPOS = [
   {
     name: "essence-back",
     tag: "API",
-    description: "FastAPI · prix des carburants quasi temps réel, environ 9 800 stations suivies.",
+    description: "Go · prix des carburants relevés toutes les heures, environ 9 800 stations suivies.",
   },
   {
     name: "essence-front",
@@ -243,7 +243,7 @@ export default function HomePage() {
           <h2 className="section-title">L&apos;écosystème, repo par repo</h2>
           <p className="section-subtitle">
             6 repos indépendants, tous publics sur GitHub — chacun avec son propre cycle de vie et
-            sa propre CI/CD.
+            ses propres tests automatiques.
           </p>
           <div className="ecosystem__grid">
             {REPOS.map((repo) => (
